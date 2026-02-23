@@ -1,0 +1,31 @@
+# ===============================
+# Node.js Dependencies (auto-generated)
+# ===============================
+backend/node_modules/
+frontend/node_modules/
+
+# ===============================
+# Environment Variables (SECRET)
+# ===============================
+backend/.env
+
+# ===============================
+# SQLite Database (local data)
+# ===============================
+backend/support.db
+
+# ===============================
+# Logs
+# ===============================
+*.log
+
+# ===============================
+# OS Generated Files
+# ===============================
+.DS_Store
+Thumbs.db
+
+# ===============================
+# Build folders (React production build)
+# ===============================
+frontend/build/
