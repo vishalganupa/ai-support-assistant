@@ -10,7 +10,7 @@ function App() {
     const userMsg = { role: "user", content: input };
     setMessages([...messages, userMsg]);
 
-    const res = await axios.post("http://localhost:5000/chat", {
+    const res = await axios.post("https://ai-support-backend.onrender.com/chat", {
       message: input,
       sessionId
     });
